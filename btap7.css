@@ -1,0 +1,99 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('./anh07/01.png') center/cover;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 40px 20px;
+    background-color: #fdfaf7;
+}
+
+.gallery-item {
+    position: relative;
+    flex: 1 1 calc(25% - 20px);
+    height: 300px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+    color: white;
+}
+
+.overlay h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.overlay p {
+    margin: 5px 0 0;
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+.reservation-section {
+    background-color: #8b0000;
+    padding: 60px 20px;
+    text-align: center;
+    color: white;
+}
+
+.reservation-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 800px;
+    margin: 30px auto 0;
+}
+
+.reservation-form input {
+    flex: 1 1 calc(33.33% - 15px);
+    padding: 12px;
+    border-radius: 5px;
+    border: none;
+    box-sizing: border-box;
+}
+
+.reservation-form button {
+    flex: 1 1 100%;
+    padding: 15px;
+    background: white;
+    color: #8b0000;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.footer {
+    background: #111;
+    color: #777;
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+}
